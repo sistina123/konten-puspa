@@ -1,0 +1,6 @@
+{
+  "name": "Content Planner",
+  "description": "Aplikasi dashboard terpusat untuk mengelola ide konten, menghasilkan ide dengan AI, menyusun kalender editorial, dan memantau progres publikasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
